@@ -58,7 +58,6 @@ export function Footer() {
     </div>
     <div className="wide mt-12 grid gap-2 border-t-2 border-butter/25 pt-6 text-[15px]">
       <p className="font-bold">{studio.copyright}</p>
-      <p>This is a demo site. The studio, classes, dates and prices are made up, and nothing here can be booked or bought.</p>
     </div>
   </footer>
 }

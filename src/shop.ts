@@ -3,7 +3,7 @@
 export const studio = {
   name: 'The Palette Room',
   address: '12 Sample Street',
-  email: 'hello@example.com',
+  email: 'info@palette-room.com',
   phone: '555 0142',
   copyright: '© 2026 The Palette Room by ajyn. All rights reserved.',
   currency: 'USD',
